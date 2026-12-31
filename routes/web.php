@@ -37,6 +37,10 @@ Route::get('/iffa', function () {
     return view('iffa');
 });
 
+Route::get('/starfactor', function () {
+    return view('starfactor');
+});
+
 
 Route::get('/memberships/register', [ MembershipController::class, 'create']  )->name('memberships.create');
 Route::get('/memberships/reg-confirm', [ MembershipController::class, 'regConfirm']  )->name('memberships.reg_confirm');

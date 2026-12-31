@@ -106,7 +106,7 @@
             overview of the typical structure of IFFA Summit:
           </span>
           <div class="reg-logo mx-auto">
-            <img src="{{asset('a/images/logo.png" alt="logo')}}" />
+            <img src="{{asset('a/images/logo.png')}}" alt="logo" />
             <!-- <img src="images/logo2.png" alt="logo" /> -->
           </div>
         </div>
@@ -527,7 +527,7 @@
             <div class="card__header">
               <div class="image-background">
                 <img
-                  src="images/person1.png"
+                  src="{{asset('a/images/person1.png')}}"
                   class="card-img-top"
                   alt="photo"
                 />
@@ -545,7 +545,7 @@
             <div class="card__header">
               <div class="image-background">
                 <img
-                  src="images/person2.png"
+                  src="{{asset('a/images/person2.png')}}"
                   class="card-img-top"
                   alt="photo"
                 />
@@ -563,7 +563,7 @@
             <div class="card__header">
               <div class="image-background">
                 <img
-                  src="images/person3.png"
+                  src="{{asset('a/images/person3.png')}}"
                   class="card-img-top"
                   alt="photo"
                 />
@@ -581,7 +581,7 @@
             <div class="card__header">
               <div class="image-background">
                 <img
-                  src="images/person4.png"
+                  src="{{asset('a/images/person4.png')}}"
                   class="card-img-top"
                   alt="photo"
                 />
@@ -599,7 +599,7 @@
             <div class="card__header">
               <div class="image-background">
                 <img
-                  src="images/person5.png"
+                  src="{{asset('a/images/person5.png')}}"
                   class="card-img-top"
                   alt="photo"
                 />
@@ -617,7 +617,7 @@
             <div class="card__header">
               <div class="image-background">
                 <img
-                  src="images/person6.png"
+                  src="{{asset('a/images/person6.png')}}"
                   class="card-img-top"
                   alt="photo"
                 />
@@ -635,7 +635,7 @@
             <div class="card__header">
               <div class="image-background">
                 <img
-                  src="images/person7.png"
+                  src="{{asset('a/images/person7.png')}}"
                   class="card-img-top"
                   alt="photo"
                 />
@@ -653,7 +653,7 @@
             <div class="card__header">
               <div class="image-background">
                 <img
-                  src="images/person8.png"
+                  src="{{asset('a/images/person8.png')}}"
                   class="card-img-top"
                   alt="photo"
                 />
@@ -671,7 +671,7 @@
             <div class="card__header">
               <div class="image-background">
                 <img
-                  src="images/person6.png"
+                  src="{{asset('a/images/person6.png')}}"
                   class="card-img-top"
                   alt="photo"
                 />
@@ -758,7 +758,7 @@
         <div class="col-sm-6 mb-3 mb-sm-0">
           <!-- <div class="card border-0">
             <div class="card-body">
-              <img src="images/colon.png" alt="" />
+              <img src="{{asset('a/images/colon.png')}}" alt="" />
 
               <div class="card-text mt-5 fs-3">
                 <p class="initial-text">
@@ -797,7 +797,7 @@
                 </button>
               </div>
               <div class="profile d-flex align-items-center gap-5 mt-5">
-                <img src="images/profile.png" alt="" />
+                <img src="{{asset('a/images/profile.png')}}" alt="" />
                 <div class="content text-light">
                   <h4>Lucky owoicho</h4>
                   <p>

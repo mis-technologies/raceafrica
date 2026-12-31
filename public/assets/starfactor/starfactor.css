@@ -1,0 +1,72 @@
+/* StarFactor landing page. Everything is scoped to .sf so the rest of the site is unaffected. */
+@font-face{font-family:"SF Grotesk";font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F;src:url(fonts/sg-700.woff2) format("woff2")}
+@font-face{font-family:"SF Grotesk";font-weight:700;font-display:swap;unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20CF;src:url(fonts/sg-700-ext.woff2) format("woff2")}
+@font-face{font-family:"SF Inter";font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F;src:url(fonts/in-400.woff2) format("woff2")}
+@font-face{font-family:"SF Inter";font-weight:400;font-display:swap;unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20CF;src:url(fonts/in-400-ext.woff2) format("woff2")}
+@font-face{font-family:"SF Inter";font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F;src:url(fonts/in-700.woff2) format("woff2")}
+@font-face{font-family:"SF Inter";font-weight:700;font-display:swap;unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20CF;src:url(fonts/in-700-ext.woff2) format("woff2")}
+
+/* Values below are the design's own; only the navbar offset and link focus styles are additions. */
+.sf{background:#000;color:#ddd8cc;font:14px/1.55 "SF Inter",sans-serif;overflow:hidden}
+.sf *{box-sizing:border-box}
+.sf-wrap{max-width:1000px;margin:0 auto;padding:32px 24px}
+.sf h1,.sf h2,.sf h3{font-family:"SF Grotesk",sans-serif;font-weight:700;line-height:1.2;margin:0}
+.sf h1{font-size:40px;color:#f5b83d;margin:12px 0 16px}
+.sf h1 span{display:inline-block}
+.sf h2{font-size:25px;color:#f7f3ea;margin:6px 0 10px}
+.sf h3{font-size:15px;color:#f5b83d;margin-bottom:8px}
+.sf p{font:inherit;color:inherit;margin:0 0 9px}
+.sf b{font-weight:700;color:inherit}
+.sf ul{list-style:disc;margin:0;padding:0 0 0 17px;font-size:12.5px}
+.sf li{list-style:disc;margin:0;font:inherit;color:inherit}
+.sf-label{font:700 10.5px/normal "SF Grotesk",sans-serif;letter-spacing:.08em;color:#f5b83d;margin:22px 0 8px}
+.sf-section .sf-wrap>.sf-label:first-child{margin-top:0}
+
+/* Hero: the site navbar overlays the top of the page, hence the extra top padding */
+.sf-hero{background:radial-gradient(ellipse at 50% 0,#2b2007 0,#000 75%)}
+.sf-hero .sf-wrap{padding-top:120px}
+.sf-logo{width:270px;height:auto;display:block;margin-bottom:12px}
+.sf-hero-grid{display:flex;gap:30px;align-items:flex-start;margin-top:8px}
+.sf-photo{display:block;width:270px;height:auto;border-radius:14px}
+.sf-hero h3:not(:first-child){margin-top:18px}
+.sf .sf-prize{font:700 15px/1.4 "SF Grotesk",sans-serif;color:#f7f3ea;border-left:4px solid #f5b83d;padding-left:14px;margin:18px 0 22px}
+.sf .sf-note{font-size:12px;margin-top:10px}
+.sf-btn{display:inline-block;background:#f5b83d;color:#14100a;font-weight:700;text-decoration:none;padding:12px 22px;border-radius:7px}
+.sf-btn:hover,.sf-btn:focus{background:#ffce66;color:#14100a;text-decoration:none}
+.sf a:focus-visible{outline:3px solid #f7f3ea;outline-offset:3px}
+
+.sf-grid{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0}
+.sf-card{background:linear-gradient(135deg,#241c0a,#12101a);border:1px solid #4a3a12;border-radius:12px;padding:15px}
+.sf-card p{font-size:12.5px;margin:0}
+.sf-grid>.sf-card{width:calc((100% - 12px)/2)}
+.sf-grid>.sf-card p{margin-bottom:6px}
+.sf-three>.sf-card{width:calc((100% - 24px)/3)}
+.sf-three>.sf-card p{margin:0}
+.sf-wide{margin:12px 0}
+.sf-debt{background:#f5b83d;color:#14100a;border-radius:10px;padding:13px 16px}
+.sf-debt h3{color:#14100a}
+.sf-grand{border:2px solid #f5b83d;padding:20px 22px;margin:14px 0}
+.sf-grand .sf-label{margin:0 0 6px}
+.sf-grand h2{color:#f5b83d;font-size:24px}
+.sf .sf-grand p{font-size:13px}
+.sf .sf-debt p{margin:0}
+
+.sf-end{text-align:center}
+.sf-end .sf-wrap{padding-top:0}
+.sf-end h2{font-size:23px}
+.sf-contact{max-width:340px;margin:16px auto 12px}
+.sf-contact a{color:#f5b83d}
+.sf-end .sf-label{margin:4px 0 0}
+
+/* The mobile header is taller than the desktop one */
+@media (max-width:991px){
+  .sf-hero .sf-wrap{padding-top:144px}
+}
+@media (max-width:700px){
+  .sf-hero-grid{flex-direction:column}
+  .sf-grid>.sf-card{width:100%}
+  .sf h1{font-size:32px}
+}
+
+/* This stylesheet only loads on the StarFactor page, which doesn't use the site's loading screen */
+#preloader-active{display:none!important}
