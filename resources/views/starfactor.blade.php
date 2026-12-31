@@ -3,7 +3,7 @@
 @section('title', 'StarFactor | Race Africa')
 
 @push('styles')
-<link rel="stylesheet" href="{{ asset('assets/starfactor/starfactor.css') }}">
+<link rel="stylesheet" href="{{ asset('assets/starfactor/starfactor.css') }}?v={{ filemtime(public_path('assets/starfactor/starfactor.css')) }}">
 @endpush
 
 @php

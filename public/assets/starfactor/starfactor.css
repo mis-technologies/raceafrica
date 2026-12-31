@@ -58,14 +58,51 @@
 .sf-contact a{color:#f5b83d}
 .sf-end .sf-label{margin:4px 0 0}
 
-/* The mobile header is taller than the desktop one */
+/* Phones and tablets: one solid 64px bar that stays put, instead of the site's
+   sticky header, which collapses on scroll and cuts off the menu icon */
 @media (max-width:991px){
-  .sf-hero .sf-wrap{padding-top:144px}
+  .navbar-area,.navbar-area.is-sticky{position:fixed;height:64px;padding:0;background:#000!important;border-bottom:1px solid #2b2007;box-shadow:none;animation:none;transition:none}
+  .navbar-area .container{max-width:none;padding:0 20px}
+  .navbar-area .luvion-responsive-menu{height:64px}
+  .navbar-area .logo{position:absolute;left:0;top:0;width:auto;height:64px;display:flex;align-items:center;z-index:1000}
+  .navbar-area .logo a{display:block}
+  .navbar-area .logo img{display:block!important;width:200px!important;height:60px!important;max-width:none;margin-left:-60px;object-fit:cover}
+  .navbar-area .mean-container .mean-bar{top:0;left:0;min-height:64px}
+  .navbar-area .mean-container a.meanmenu-reveal{box-sizing:border-box;top:10px;right:-8px!important;left:auto!important;width:44px;height:44px;padding:12px 8px;color:#fff!important;line-height:20px;text-align:center!important}
+  .navbar-area .mean-container a.meanmenu-reveal span{top:0;height:3px;margin:0;background:#fff!important}
+  .navbar-area .mean-container a.meanmenu-reveal span span{top:8px} /* the menu script nests the three lines */
+  .navbar-area .mean-container .mean-nav{width:calc(100% + 40px);margin:64px -20px 0;background:#0d0b06;border-bottom:1px solid #4a3a12}
+  .navbar-area .luvion-responsive-menu.mean-container .navbar-nav{height:auto;max-height:calc(100vh - 64px);overflow-y:auto;box-shadow:none}
+  .navbar-area .luvion-responsive-menu.mean-container .mean-nav ul li a{box-sizing:border-box;width:100%;padding:15px 20px;font-size:16px;color:#f7f3ea;border-top:1px solid #2b2007}
+  .navbar-area .luvion-responsive-menu.mean-container .mean-nav ul li a.active{color:#f7f3ea}
+  .navbar-area .luvion-responsive-menu.mean-container .mean-nav ul li a[href$="/starfactor"]{color:#f5b83d}
+  .sf-hero .sf-wrap{padding-top:92px}
 }
 @media (max-width:700px){
-  .sf-hero-grid{flex-direction:column}
+  .sf{font-size:16px;line-height:1.6}
+  .sf-wrap{padding:28px 20px}
+  .sf-hero .sf-wrap{padding-top:88px}
+  .sf-logo{width:220px}
+  .sf h1{font-size:clamp(30px,9.4vw,40px);line-height:1.15}
+  .sf h1 span{display:block}
+  .sf h2,.sf-end h2{font-size:24px}
+  .sf-grand h2{font-size:22px}
+  .sf h3{font-size:18px}
+  .sf p{margin-bottom:12px}
+  .sf ul,.sf-card p,.sf .sf-grand p{font-size:15px}
+  .sf li{margin-bottom:6px}
+  .sf-label{font-size:12px;line-height:1.5}
+  .sf .sf-prize{font-size:17px}
+  .sf .sf-note{font-size:14px;text-align:center}
+  .sf-btn{display:block;padding:15px 20px;font-size:17px;text-align:center}
+  .sf-hero-grid{flex-direction:column;gap:20px}
+  .sf-photo{width:100%;max-width:420px;margin:0 auto}
   .sf-grid>.sf-card{width:100%}
-  .sf h1{font-size:32px}
+  .sf-card{padding:18px}
+  .sf-grand{padding:20px 16px}
+  .sf-end .sf-wrap{padding-top:0}
+  .sf-contact{max-width:none;overflow-wrap:anywhere}
+  .go-top{display:none} /* it would cover the full-width Apply button */
 }
 
 /* This stylesheet only loads on the StarFactor page, which doesn't use the site's loading screen */
